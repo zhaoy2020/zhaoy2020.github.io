@@ -1,5 +1,14 @@
 const papers = [
   {
+    title: "Rhizosphere association consistently structures soil microbial communities in potato agroecosystems across nationwide environmental and management gradients",
+    authors: "Yu Zhao, Jiahe Huang, Ziyi Liu, Francis M. Martin, Yan Li, Qingchao Zeng, Qi Wang, Zhenshuo Wang",
+    year: 2026,
+    journal: "Microbiological Research",
+    topic: ["AI for Science", "Plant Microecology"],
+    img: "https://ars.els-cdn.com/content/image/1-s2.0-S0944501326004647-gr1.jpg",
+    link: "https://doi.org/10.1016/j.micres.2026.128900"
+  },
+  {
     title: "Amplicon sequencing dataset of rhizosphere microbiomes associated with potato cultivation in Southwest China",
     authors: "Yu Zhao, Wenxuan Chen, Haiping Shen, Yun Xu, Zhenshuo Wang, Qi Wang",
     year: 2026,
