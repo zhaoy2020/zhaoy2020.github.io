@@ -1,7 +1,7 @@
 const papers = [
   {
     title: "Rhizosphere association consistently structures soil microbial communities in potato agroecosystems across nationwide environmental and management gradients",
-    authors: "Yu Zhao, Jiahe Huang, Ziyi Liu, Francis M. Martin, Yan Li, Qingchao Zeng, Qi Wang, Zhenshuo Wang",
+    authors: "Yu Zhao, Jiahe Huang, Ziyi Liu, Francis M. Martin, Yan Li, Qingchao Zeng, Qi Wang*, Zhenshuo Wang*",
     year: 2026,
     journal: "Microbiological Research",
     topic: ["AI for Science", "Plant Microecology"],
